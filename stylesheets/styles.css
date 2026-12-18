@@ -103,6 +103,14 @@ img {
   max-width:100%;
 }
 
+/* Crop the headshot without altering the original photo. */
+header > img {
+  width:270px;
+  aspect-ratio:10 / 11;
+  object-fit:cover;
+  object-position:center 20%;
+}
+
 header {
   width:270px;
   float:left;
